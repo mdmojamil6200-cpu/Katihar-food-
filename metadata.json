@@ -1,0 +1,6 @@
+{
+  "name": "Katihar Food",
+  "description": "Food delivery platform for Katihar, Bihar with customer ordering, restaurant partner dashboard, and admin management powered by Firebase Firestore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
